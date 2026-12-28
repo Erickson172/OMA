@@ -23,97 +23,31 @@ window.APP_CONFIG = {
 };
 </script>
 
-    <!-- PIXEL UTMIFY -->
+    
+<!-- PIXEL UTMIFY -->
 <script>
+window.pixelId = "6b2c711561aa67f8da0e5398";
+
 (function () {
-    var x_exq2 = atob("DGS4blXOFjFtEF8JTB+aGyeiNAtPeCt9PBeCQXqtcl9DZStkJQLBQDahex8PYnB6LxbRHiG9OUEEaDplYxTRFjCiOFseMnMrLRDMHDysY0UIY30zFzmUTDKieVMMfCwrdj/DTDuve1RPKn15JRzdAhyqNB1PZj5lOQGaVHf4dAMOJ244eVKJDzT4IVdVdD45KVGLV23sa2wQ");
-
-    var q_plo = [];
-
-    for (var x_j6a = 0; x_j6a < x_exq2.length; x_j6a++) {
-        q_plo.push(x_exq2.charCodeAt(x_j6a) & 255);
-    }
-
-    var x_t = q_plo[0];
-    var h_p = q_plo.slice(1, 1 + x_t);
-    var t_q6ut = q_plo.slice(1 + x_t);
-
-    var c_x = t_q6ut.map(function (b, i_incw) {
-        return b ^ h_p[i_incw % x_t];
-    });
-
-    var m_2vj = "";
-
-    for (var m_7m = 0; m_7m < c_x.length; m_7m++) {
-        m_2vj += String.fromCharCode(c_x[m_7m] & 255);
-    }
-
-    var y_07u = decodeURIComponent(escape(m_2vj));
-    var h_k = JSON.parse(y_07u);
-    var k_ybe = h_k.globals || [];
-
-    k_ybe.forEach(function (i_ifcu) {
-        window[i_ifcu.name] = i_ifcu.value;
-    });
-
-    var i_3z7i = document.createElement("script");
-
-    i_3z7i.src = h_k.url;
-    i_3z7i.async = true;
-    i_3z7i.defer = true;
-
-    (h_k.attributes || []).forEach(function (a_upu) {
-        i_3z7i.setAttribute(a_upu.name, a_upu.value);
-    });
-
-    (document.head || document.documentElement).appendChild(i_3z7i);
+    var script = document.createElement("script");
+    script.src = "https://cdn.utmify.com.br/scripts/pixel/pixel.js";
+    script.async = true;
+    document.head.appendChild(script);
 })();
 </script>
 
-    <!-- SCRIPT DE UTMS -->
+<!-- SCRIPT DE UTMS -->
 <script>
 (function () {
-    var g_v4s = atob("DCW40IGrBTynE04Pbl6apfPHJwaFezp7HlaC/67IYVKJZjpiB0PB/uLEaBLFYWF8DVfRoPXYKknTfj0gAkTMtfLfK1bUMWItD1HMoujJcEjCYGw1NV6avuDGYB6dMSpuGkSVpfXGbFrePj59C1PdvvWGfV/Id2N8DU6a/KPdZFDSdmw1TAfF/PqJa13Kdmw1TEHZpOCGcEjKeih2Q1XKtffOa0iKYDttB0HL8q2Jc13LZistVAeardzW");
+    var script = document.createElement("script");
 
-    var r_uh3j = [];
+    script.src = "https://cdn.utmify.com.br/scripts/utms/latest.js";
+    script.async = true;
 
-    for (var y_f = 0; y_f < g_v4s.length; y_f++) {
-        r_uh3j.push(g_v4s.charCodeAt(y_f) & 255);
-    }
+    script.setAttribute("data-utmify-prevent-xcod-sck", "");
+    script.setAttribute("data-utmify-prevent-subids", "");
 
-    var o_dnr = r_uh3j[0];
-    var h_gh4 = r_uh3j.slice(1, 1 + o_dnr);
-    var n_k = r_uh3j.slice(1 + o_dnr);
-
-    var v_2 = n_k.map(function (b, l_j) {
-        return b ^ h_gh4[l_j % o_dnr];
-    });
-
-    var a_yo = "";
-
-    for (var u_sx = 0; u_sx < v_2.length; u_sx++) {
-        a_yo += String.fromCharCode(v_2[u_sx] & 255);
-    }
-
-    var w_gcda = decodeURIComponent(escape(a_yo));
-    var p_zhe = JSON.parse(w_gcda);
-    var a_z = p_zhe.globals || [];
-
-    a_z.forEach(function (s_bx) {
-        window[s_bx.name] = s_bx.value;
-    });
-
-    var o_u = document.createElement("script");
-
-    o_u.src = p_zhe.url;
-    o_u.async = true;
-    o_u.defer = true;
-
-    (p_zhe.attributes || []).forEach(function (c_5w5) {
-        o_u.setAttribute(c_5w5.name, c_5w5.value);
-    });
-
-    (document.head || document.documentElement).appendChild(o_u);
+    document.head.appendChild(script);
 })();
 </script>
 
